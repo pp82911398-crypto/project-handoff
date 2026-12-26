@@ -1,0 +1,4 @@
+interface:
+  display_name: "项目交接"
+  short_description: "让多个 AI 共享项目进度、定稿位置和重要决定，收工后核对同步结果"
+  default_prompt: "请用 $project-handoff 接手当前项目，先核对主稿、进度和待办。"
